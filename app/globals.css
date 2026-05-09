@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  /* Approved palette — see mind_island_corrected_visual_design_guide_with_palette.md §8A */
+  --color-cream: #fff7eb;          /* Family D — warm cream white (base) */
+  --color-cream-deep: #ffeccf;     /* Family D — soft sand cream */
+  --color-sage: #afcfa3;           /* Family B — soft plant green */
+  --color-sage-deep: #7a9c57;      /* Family B — leaf green (anchor accent) */
+  --color-peach: #ffeccf;          /* Family D — sand cream (was candy peach) */
+  --color-peach-deep: #dfb9b6;     /* Family A — muted warm blush (CTA) */
+  --color-pink-soft: #f1ddd6;      /* Family C — powder blush */
+  --color-sky-soft: #b7cede;       /* Family A — soft powder blue */
+  --color-ink: #2d2a26;            /* unchanged */
+
+  /* New explicit-role accent tokens */
+  --color-mist: #fafcfb;           /* Family A — near-white mist */
+  --color-botanical: #f2f5ed;      /* Family B — pale botanical white */
+  --color-petal: #f2b7b6;          /* Family C — focal warm accent (sparing) */
+  --color-denim: #78a3c5;          /* Family D — focal cool accent (sparing) */
+
+  --font-display: var(--font-quicksand), "Nunito", ui-rounded, system-ui,
+    sans-serif;
+
+  --shadow-soft: 0 12px 36px rgb(97 75 45 / 0.08);
+  --shadow-button: 0 6px 14px rgb(118 84 49 / 0.10);
+
+  --animate-loader-drift: loader-drift 3.8s ease-in-out infinite;
+  --animate-soft-pulse: soft-pulse 2.8s ease-in-out infinite;
+}
+
+:root {
+  color-scheme: only light;
+  background: #fff7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 1024px;
+  min-height: 100%;
+  background: var(--color-cream);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(135deg, rgb(223 185 182 / 0.10), transparent 50%),
+    var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  letter-spacing: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: rgb(223 185 182 / 0.55);
+}
+
+:focus-visible {
+  outline: 3px solid rgb(223 185 182 / 0.80);
+  outline-offset: 3px;
+}
+
+@keyframes loader-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(2deg);
+  }
+}
+
+@keyframes soft-pulse {
+  0%,
+  100% {
+    opacity: 0.58;
+    transform: scale(0.96);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}

@@ -1,0 +1,584 @@
+[
+  {
+    "id": "gym-user-U001-2025-09-17",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows limited sleep, strong movement, a lower mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 5.8 hours. Steps: 19772. Calories burned: 2645. Water intake: 571 ml. Mood score: 2. Study hours: 0.4.",
+    "agentHints": [
+      "sleep reflection",
+      "hydration reminder",
+      "activity encouragement",
+      "gentle recovery",
+      "wellness check-in"
+    ],
+    "metadata": {
+      "userId": "U001",
+      "date": "2025-09-17",
+      "wakeUpTime": "07:02",
+      "sleepHours": 5.8,
+      "steps": 19772,
+      "caloriesBurned": 2645,
+      "waterIntakeMl": 571,
+      "moodScore": 2,
+      "studyHours": 0.4,
+      "energyLevel": "low",
+      "riskLevel": "high",
+      "sourceRowIndex": 0
+    }
+  },
+  {
+    "id": "gym-user-U002-2025-07-15",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Low-energy day",
+    "summary": "This day shows limited sleep, strong movement, and a middling mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 5 hours. Steps: 14764. Calories burned: 3325. Water intake: 4890 ml. Mood score: 6. Study hours: 4.1.",
+    "agentHints": [
+      "sleep reflection",
+      "activity encouragement",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U002",
+      "date": "2025-07-15",
+      "wakeUpTime": "05:27",
+      "sleepHours": 5,
+      "steps": 14764,
+      "caloriesBurned": 3325,
+      "waterIntakeMl": 4890,
+      "moodScore": 6,
+      "studyHours": 4.1,
+      "energyLevel": "low",
+      "riskLevel": "medium",
+      "sourceRowIndex": 1
+    }
+  },
+  {
+    "id": "gym-user-U003-2025-05-02",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Low-energy recovery day",
+    "summary": "This day shows limited sleep, low movement, and a lower mood score. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 5.7 hours. Steps: 2225. Calories burned: 1954. Water intake: 3183 ml. Mood score: 1. Study hours: 4.6.",
+    "agentHints": [
+      "sleep reflection",
+      "movement nudge",
+      "gentle recovery",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U003",
+      "date": "2025-05-02",
+      "wakeUpTime": "08:32",
+      "sleepHours": 5.7,
+      "steps": 2225,
+      "caloriesBurned": 1954,
+      "waterIntakeMl": 3183,
+      "moodScore": 1,
+      "studyHours": 4.6,
+      "energyLevel": "low",
+      "riskLevel": "high",
+      "sourceRowIndex": 2
+    }
+  },
+  {
+    "id": "gym-user-U004-2025-10-25",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Low-energy day",
+    "summary": "This day shows long sleep, moderate movement, and a middling mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 9.4 hours. Steps: 4055. Calories burned: 2144. Water intake: 2530 ml. Mood score: 4. Study hours: 3.3.",
+    "agentHints": [
+      "gentle recovery",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U004",
+      "date": "2025-10-25",
+      "wakeUpTime": "06:42",
+      "sleepHours": 9.4,
+      "steps": 4055,
+      "caloriesBurned": 2144,
+      "waterIntakeMl": 2530,
+      "moodScore": 4,
+      "studyHours": 3.3,
+      "energyLevel": "low",
+      "riskLevel": "medium",
+      "sourceRowIndex": 3
+    }
+  },
+  {
+    "id": "gym-user-U005-2025-02-02",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Low-energy day",
+    "summary": "This day shows limited sleep, moderate movement, and a positive mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 5.3 hours. Steps: 4314. Calories burned: 2729. Water intake: 4028 ml. Mood score: 8. Study hours: 2.5.",
+    "agentHints": [
+      "sleep reflection",
+      "positive reinforcement",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U005",
+      "date": "2025-02-02",
+      "wakeUpTime": "05:54",
+      "sleepHours": 5.3,
+      "steps": 4314,
+      "caloriesBurned": 2729,
+      "waterIntakeMl": 4028,
+      "moodScore": 8,
+      "studyHours": 2.5,
+      "energyLevel": "low",
+      "riskLevel": "medium",
+      "sourceRowIndex": 4
+    }
+  },
+  {
+    "id": "gym-user-U006-2025-01-23",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Low-energy recovery day",
+    "summary": "This day shows limited sleep, low movement, and a lower mood score. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 5 hours. Steps: 1050. Calories burned: 2266. Water intake: 4033 ml. Mood score: 3. Study hours: 2.9.",
+    "agentHints": [
+      "sleep reflection",
+      "movement nudge",
+      "gentle recovery",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U006",
+      "date": "2025-01-23",
+      "wakeUpTime": "08:48",
+      "sleepHours": 5,
+      "steps": 1050,
+      "caloriesBurned": 2266,
+      "waterIntakeMl": 4033,
+      "moodScore": 3,
+      "studyHours": 2.9,
+      "energyLevel": "low",
+      "riskLevel": "high",
+      "sourceRowIndex": 5
+    }
+  },
+  {
+    "id": "gym-user-U007-2025-06-05",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Strong activity day",
+    "summary": "This day shows long sleep, strong movement, and a positive mood score. A good moment for habit reflection and positive reinforcement.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 9.2 hours. Steps: 18718. Calories burned: 3297. Water intake: 1623 ml. Mood score: 10. Study hours: 5.3.",
+    "agentHints": [
+      "activity encouragement",
+      "positive reinforcement",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U007",
+      "date": "2025-06-05",
+      "wakeUpTime": "09:04",
+      "sleepHours": 9.2,
+      "steps": 18718,
+      "caloriesBurned": 3297,
+      "waterIntakeMl": 1623,
+      "moodScore": 10,
+      "studyHours": 5.3,
+      "energyLevel": "high",
+      "riskLevel": "low",
+      "sourceRowIndex": 6
+    }
+  },
+  {
+    "id": "gym-user-U008-2025-05-25",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Study-focused day",
+    "summary": "This day shows reasonable sleep, moderate movement, and a positive mood score. A steady baseline worth reinforcing.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 7.6 hours. Steps: 7822. Calories burned: 3631. Water intake: 3667 ml. Mood score: 10. Study hours: 7.6.",
+    "agentHints": [
+      "positive reinforcement",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U008",
+      "date": "2025-05-25",
+      "wakeUpTime": "09:28",
+      "sleepHours": 7.6,
+      "steps": 7822,
+      "caloriesBurned": 3631,
+      "waterIntakeMl": 3667,
+      "moodScore": 10,
+      "studyHours": 7.6,
+      "energyLevel": "medium",
+      "riskLevel": "low",
+      "sourceRowIndex": 7
+    }
+  },
+  {
+    "id": "gym-user-U009-2025-03-29",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Strong activity day",
+    "summary": "This day shows long sleep, strong movement, and a positive mood score. A good moment for habit reflection and positive reinforcement.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8.1 hours. Steps: 19960. Calories burned: 1798. Water intake: 4073 ml. Mood score: 9. Study hours: 4.6.",
+    "agentHints": [
+      "activity encouragement",
+      "positive reinforcement",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U009",
+      "date": "2025-03-29",
+      "wakeUpTime": "07:57",
+      "sleepHours": 8.1,
+      "steps": 19960,
+      "caloriesBurned": 1798,
+      "waterIntakeMl": 4073,
+      "moodScore": 9,
+      "studyHours": 4.6,
+      "energyLevel": "high",
+      "riskLevel": "low",
+      "sourceRowIndex": 8
+    }
+  },
+  {
+    "id": "gym-user-U011-2025-08-28",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Strong activity day",
+    "summary": "This day shows long sleep, strong movement, and a positive mood score. A good moment for habit reflection and positive reinforcement.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8 hours. Steps: 18877. Calories burned: 2138. Water intake: 2156 ml. Mood score: 7. Study hours: 5.7.",
+    "agentHints": [
+      "activity encouragement",
+      "positive reinforcement",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U011",
+      "date": "2025-08-28",
+      "wakeUpTime": "08:33",
+      "sleepHours": 8,
+      "steps": 18877,
+      "caloriesBurned": 2138,
+      "waterIntakeMl": 2156,
+      "moodScore": 7,
+      "studyHours": 5.7,
+      "energyLevel": "high",
+      "riskLevel": "low",
+      "sourceRowIndex": 10
+    }
+  },
+  {
+    "id": "gym-user-U012-2025-01-18",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Steady day with check-in points",
+    "summary": "This day shows long sleep, moderate movement, and a middling mood score. A steady baseline worth reinforcing.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8.8 hours. Steps: 3530. Calories burned: 1471. Water intake: 3660 ml. Mood score: 6. Study hours: 3.7.",
+    "agentHints": [
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U012",
+      "date": "2025-01-18",
+      "wakeUpTime": "06:05",
+      "sleepHours": 8.8,
+      "steps": 3530,
+      "caloriesBurned": 1471,
+      "waterIntakeMl": 3660,
+      "moodScore": 6,
+      "studyHours": 3.7,
+      "energyLevel": "medium",
+      "riskLevel": "low",
+      "sourceRowIndex": 11
+    }
+  },
+  {
+    "id": "gym-user-U017-2025-03-07",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Steady day with check-in points",
+    "summary": "This day shows reasonable sleep, moderate movement, and a middling mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 7.4 hours. Steps: 11655. Calories burned: 1220. Water intake: 4607 ml. Mood score: 5. Study hours: 3.8.",
+    "agentHints": [
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U017",
+      "date": "2025-03-07",
+      "wakeUpTime": "07:50",
+      "sleepHours": 7.4,
+      "steps": 11655,
+      "caloriesBurned": 1220,
+      "waterIntakeMl": 4607,
+      "moodScore": 5,
+      "studyHours": 3.8,
+      "energyLevel": "medium",
+      "riskLevel": "medium",
+      "sourceRowIndex": 16
+    }
+  },
+  {
+    "id": "gym-user-U021-2025-09-26",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Strong activity day",
+    "summary": "This day shows reasonable sleep, strong movement, and a positive mood score. A steady baseline worth reinforcing.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 6.2 hours. Steps: 19896. Calories burned: 3719. Water intake: 3724 ml. Mood score: 9. Study hours: 4.2.",
+    "agentHints": [
+      "activity encouragement",
+      "positive reinforcement",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U021",
+      "date": "2025-09-26",
+      "wakeUpTime": "06:20",
+      "sleepHours": 6.2,
+      "steps": 19896,
+      "caloriesBurned": 3719,
+      "waterIntakeMl": 3724,
+      "moodScore": 9,
+      "studyHours": 4.2,
+      "energyLevel": "medium",
+      "riskLevel": "low",
+      "sourceRowIndex": 20
+    }
+  },
+  {
+    "id": "gym-user-U045-2025-07-18",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Strong activity day",
+    "summary": "This day shows reasonable sleep, strong movement, and a middling mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 7.7 hours. Steps: 17800. Calories burned: 3746. Water intake: 1301 ml. Mood score: 5. Study hours: 5.9.",
+    "agentHints": [
+      "hydration reminder",
+      "activity encouragement",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U045",
+      "date": "2025-07-18",
+      "wakeUpTime": "07:20",
+      "sleepHours": 7.7,
+      "steps": 17800,
+      "caloriesBurned": 3746,
+      "waterIntakeMl": 1301,
+      "moodScore": 5,
+      "studyHours": 5.9,
+      "energyLevel": "medium",
+      "riskLevel": "medium",
+      "sourceRowIndex": 44
+    }
+  },
+  {
+    "id": "gym-user-U049-2025-08-19",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows long sleep, moderate movement, a middling mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8.1 hours. Steps: 11542. Calories burned: 2283. Water intake: 594 ml. Mood score: 5. Study hours: 0.5.",
+    "agentHints": [
+      "hydration reminder",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U049",
+      "date": "2025-08-19",
+      "wakeUpTime": "05:15",
+      "sleepHours": 8.1,
+      "steps": 11542,
+      "caloriesBurned": 2283,
+      "waterIntakeMl": 594,
+      "moodScore": 5,
+      "studyHours": 0.5,
+      "energyLevel": "medium",
+      "riskLevel": "high",
+      "sourceRowIndex": 48
+    }
+  },
+  {
+    "id": "gym-user-U054-2025-06-11",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Steady day with check-in points",
+    "summary": "This day shows long sleep, low movement, and a middling mood score. A small nudge on the weakest signal could shift the pattern.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8.6 hours. Steps: 567. Calories burned: 1216. Water intake: 4962 ml. Mood score: 5. Study hours: 5.2.",
+    "agentHints": [
+      "movement nudge",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U054",
+      "date": "2025-06-11",
+      "wakeUpTime": "08:08",
+      "sleepHours": 8.6,
+      "steps": 567,
+      "caloriesBurned": 1216,
+      "waterIntakeMl": 4962,
+      "moodScore": 5,
+      "studyHours": 5.2,
+      "energyLevel": "medium",
+      "riskLevel": "medium",
+      "sourceRowIndex": 53
+    }
+  },
+  {
+    "id": "gym-user-U059-2025-06-09",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows long sleep, low movement, a middling mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 8.3 hours. Steps: 2090. Calories burned: 3392. Water intake: 856 ml. Mood score: 6. Study hours: 2.5.",
+    "agentHints": [
+      "hydration reminder",
+      "movement nudge",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U059",
+      "date": "2025-06-09",
+      "wakeUpTime": "08:18",
+      "sleepHours": 8.3,
+      "steps": 2090,
+      "caloriesBurned": 3392,
+      "waterIntakeMl": 856,
+      "moodScore": 6,
+      "studyHours": 2.5,
+      "energyLevel": "medium",
+      "riskLevel": "high",
+      "sourceRowIndex": 58
+    }
+  },
+  {
+    "id": "gym-user-U060-2025-08-20",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows long sleep, moderate movement, a positive mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 9.4 hours. Steps: 11988. Calories burned: 1654. Water intake: 953 ml. Mood score: 7. Study hours: 2.7.",
+    "agentHints": [
+      "hydration reminder",
+      "positive reinforcement",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U060",
+      "date": "2025-08-20",
+      "wakeUpTime": "07:58",
+      "sleepHours": 9.4,
+      "steps": 11988,
+      "caloriesBurned": 1654,
+      "waterIntakeMl": 953,
+      "moodScore": 7,
+      "studyHours": 2.7,
+      "energyLevel": "high",
+      "riskLevel": "high",
+      "sourceRowIndex": 59
+    }
+  },
+  {
+    "id": "gym-user-U066-2025-06-09",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows reasonable sleep, strong movement, a middling mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 6.6 hours. Steps: 13951. Calories burned: 3444. Water intake: 738 ml. Mood score: 6. Study hours: 6.5.",
+    "agentHints": [
+      "hydration reminder",
+      "activity encouragement",
+      "study balance",
+      "wellness check-in",
+      "habit reflection"
+    ],
+    "metadata": {
+      "userId": "U066",
+      "date": "2025-06-09",
+      "wakeUpTime": "09:04",
+      "sleepHours": 6.6,
+      "steps": 13951,
+      "caloriesBurned": 3444,
+      "waterIntakeMl": 738,
+      "moodScore": 6,
+      "studyHours": 6.5,
+      "energyLevel": "medium",
+      "riskLevel": "high",
+      "sourceRowIndex": 65
+    }
+  },
+  {
+    "id": "gym-user-U146-2025-01-02",
+    "buildingId": "gym",
+    "buildingType": "wellness",
+    "title": "Hydration check-in",
+    "summary": "This day shows long sleep, strong movement, a positive mood score, and low hydration. A gentler plan with rest, hydration, and a short check-in may help.",
+    "sourceType": "daily_habit_tracker",
+    "content": "Sleep: 9.2 hours. Steps: 13780. Calories burned: 3178. Water intake: 824 ml. Mood score: 8. Study hours: 6.4.",
+    "agentHints": [
+      "hydration reminder",
+      "activity encouragement",
+      "positive reinforcement",
+      "study balance",
+      "wellness check-in"
+    ],
+    "metadata": {
+      "userId": "U146",
+      "date": "2025-01-02",
+      "wakeUpTime": "05:23",
+      "sleepHours": 9.2,
+      "steps": 13780,
+      "caloriesBurned": 3178,
+      "waterIntakeMl": 824,
+      "moodScore": 8,
+      "studyHours": 6.4,
+      "energyLevel": "high",
+      "riskLevel": "high",
+      "sourceRowIndex": 145
+    }
+  }
+]
