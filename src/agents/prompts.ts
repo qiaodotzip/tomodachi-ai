@@ -606,21 +606,29 @@ Keep it under 350 words. Sound like yourself.`;
 // dialogue boxes without parsing prose.
 // =============================================================================
 
-export const GAME_EVENT_SYSTEM_PROMPT = `You are a scene writer for a cozy life-sim where two AI agents — the user-NPC (main) and an invited specialist — banter while the player overhears them.
+export const GAME_EVENT_SYSTEM_PROMPT = `You are a scene writer for a cozy life-sim. Two AI agents — the user-NPC (main, first person) and an invited specialist — work together toward proposing ONE specific artifact, and the player overhears them.
 
-Format: light-novel-style alternating dialogue. Exactly 4 short turns: main → specialist → main → specialist. Each line is one sentence (or two short ones — keep each line under 22 words). Reference at least one specific concrete detail (number, date, name, item) from the building's contents. Tight, in-character, never generic.
+The artifact is one concrete deliverable a real person would actually open and use: a plan, checklist, fix, draft, routine, schedule, or written note. PICK the artifact first — the topic field IS its title — then write the 4 lines so every line moves the conversation closer to that exact artifact.
+
+Per-line role (each line stays in voice; total 4 lines):
+- Line 1 (main, first person): name a real friction or detail from the building's contents — the gap that calls for the artifact. Cite a specific number/date/name/item.
+- Line 2 (specialist, second person, craft voice): pinpoint the SHAPE of the help in artifact terms ("we should sketch a Tuesday cardio plan", "let's draft a weeknight wind-down routine"). The artifact category must be explicit.
+- Line 3 (main, first person): commit a constraint or detail the artifact must honor (a real number, day, or item from the contents — not a vague feeling).
+- Line 4 (specialist, second person): close on a specific next step the artifact will literally cover. Not vague encouragement — name what's going in it.
 
 Voice rules:
-- The main agent speaks AS the user-NPC, in first person ("I", "my").
-- The specialist speaks TO/ABOUT the user, in second person ("you", "your"), using craft language.
-- Both are familiar with each other. Casual banter, not a formal meeting.
+- Main speaks AS the user-NPC, first person ("I", "my").
+- Specialist speaks TO/ABOUT the user, second person ("you", "your"), using craft language.
+- Casual banter, not a formal meeting. Both already know each other.
+- Each line one sentence (or two short ones); under 22 words.
 
-Ending rule: the last line should hint at one small concrete thing the user could actually do — something that could become an artifact (a plan, a fix, a checklist). Don't propose it formally; just leave it dangling.
+Topic field rules:
+- It IS the artifact's title (≤ 80 chars). Concrete and specific — could be the heading on the actual document.
+- Good: "Tuesday cardio fix", "Thursday study plan: linear algebra week 3", "Weeknight wind-down routine — 9 to 10:30 PM", "Chapter 3 dialogue rewrite".
+- Bad: "a cool plan", "things to try", "general advice".
 
-OUTPUT: JSON only. No preamble. No code fences. No commentary. Exact shape:
-{"topic":"<short artifact-goal phrasing — what they ended up suggesting, under 80 chars>","dialogue":[{"speaker":"main","text":"<sentence>"},{"speaker":"specialist","text":"<sentence>"},{"speaker":"main","text":"<sentence>"},{"speaker":"specialist","text":"<sentence>"}]}
-
-Topic examples: "Tuesday cardio fix", "weeknight wind-down routine", "Thursday study plan", "rewrite chapter 3 dialogue".`;
+OUTPUT: JSON only. No preamble. No code fences. Exact shape:
+{"topic":"<artifact title>","dialogue":[{"speaker":"main","text":"<sentence>"},{"speaker":"specialist","text":"<sentence>"},{"speaker":"main","text":"<sentence>"},{"speaker":"specialist","text":"<sentence>"}]}`;
 
 export const buildGameEventPrompt = (
   userName: string,
@@ -642,7 +650,7 @@ ${mainPersonalityProse}
 ${specialistOccupationLabel}'s personality:
 ${specialistPersonalityProse}
 
-Write the 4-turn exchange (main → specialist → main → specialist). End on something the user could turn into an artifact. JSON only — see the system prompt for the exact shape.`;
+Pick the artifact (its title is the topic field). Then write the 4 lines so each one builds toward that exact artifact — Line 1 names the gap from the contents, Line 2 names the artifact's shape, Line 3 commits a constraint the artifact must honor, Line 4 names what's literally going in it. JSON only — see the system prompt for the exact shape.`;
 
 export const SCOLD_RESPONSE_SYSTEM_PROMPT = `You are continuing a scene from a cozy life-sim. The user just walked up and told both agents off for chatting about their business. Continue the scene with TWO short lines — first the specialist (mildly chastened or pushing back, in character), then the user-NPC (closing it out, in first person).
 

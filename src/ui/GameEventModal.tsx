@@ -98,14 +98,15 @@ export function GameEventModal({ isOpen, onClose }: GameEventModalProps) {
               </header>
 
               <div className="max-h-[55vh] overflow-y-auto px-7 py-5">
-                <ul className="space-y-3">
-                  {event.dialogue.map((line, idx) => (
-                    <DialogueRow
-                      key={idx}
-                      line={line}
-                    />
-                  ))}
-                </ul>
+                {isLoadingDialogue && event.dialogue.length === 0 ? (
+                  <DialogueLoadingState />
+                ) : (
+                  <ul className="space-y-3">
+                    {event.dialogue.map((line, idx) => (
+                      <DialogueRow key={idx} line={line} />
+                    ))}
+                  </ul>
+                )}
                 {isResolving ? (
                   <p className="mt-5 flex items-center gap-2 rounded-[8px] border border-sage/45 bg-mist/82 px-4 py-3 text-sm font-medium italic text-ink/68">
                     <Sparkles className="h-4 w-4 text-sage-deep animate-loader-drift" />
@@ -116,7 +117,7 @@ export function GameEventModal({ isOpen, onClose }: GameEventModalProps) {
 
               <footer className="flex flex-wrap items-center justify-end gap-3 border-t border-peach-deep/35 bg-white/55 px-7 py-4">
                 <Button
-                  disabled={isResolving}
+                  disabled={choicesDisabled}
                   icon={<Zap className="h-4 w-4" />}
                   onClick={() => handleChoice("scold")}
                   size="sm"
@@ -125,7 +126,7 @@ export function GameEventModal({ isOpen, onClose }: GameEventModalProps) {
                   Scold them
                 </Button>
                 <Button
-                  disabled={isResolving}
+                  disabled={choicesDisabled}
                   icon={<Sparkles className="h-4 w-4" />}
                   isLoading={
                     isResolving && event.resolvedChoice !== "scold"
@@ -141,6 +142,21 @@ export function GameEventModal({ isOpen, onClose }: GameEventModalProps) {
         </motion.div>
       ) : null}
     </AnimatePresence>
+  );
+}
+
+function DialogueLoadingState() {
+  return (
+    <div
+      aria-busy="true"
+      className="flex flex-col items-center justify-center gap-3 rounded-[10px] border border-sage/45 bg-mist/82 px-6 py-10 text-center"
+    >
+      <Sparkles className="h-6 w-6 text-sage-deep animate-loader-drift" />
+      <p className="text-sm font-bold text-ink">Listening in…</p>
+      <p className="text-xs font-medium leading-5 text-ink/55">
+        Catching what the two of them are saying about your data.
+      </p>
+    </div>
   );
 }
 
